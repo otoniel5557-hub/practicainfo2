@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europa Travel - Descubre Europa</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+            url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1400&q=80");
+            background-size:cover;
+            background-position:center;
+            color:white;
+            height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        header p{
+            font-size:22px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            background:#ff9800;
+            color:white;
+            text-decoration:none;
+            padding:15px 35px;
+            border-radius:30px;
+            font-size:18px;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#e68900;
+        }
+
+        nav{
+            background:#003366;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-weight:bold;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:40px;
+            color:#003366;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+        }
+
+        .card p{
+            padding:0 15px 20px;
+        }
+
+        .precio{
+            color:#e91e63;
+            font-size:22px;
+            font-weight:bold;
+            padding:15px;
+        }
+
+        .contacto{
+            background:#003366;
+            color:white;
+            text-align:center;
+        }
+
+        input, textarea{
+            width:80%;
+            max-width:600px;
+            padding:12px;
+            margin:10px;
+            border:none;
+            border-radius:6px;
+        }
+
+        button{
+            background:#ff9800;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            font-size:18px;
+            border-radius:30px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#001f3f;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Europa Travel</h1>
+    <p>Vive la mejor experiencia recorriendo las ciudades más increíbles de Europa.</p>
+    <a href="#destinos" class="btn">Ver Destinos</a>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#destinos">Destinos</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="destinos">
+
+<h2>Destinos Populares</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?auto=format&fit=crop&w=800&q=80">
+<h3>París</h3>
+<p>Descubre la Torre Eiffel, el Museo del Louvre y la magia de la ciudad del amor.</p>
+<div class="precio">Desde €899</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?auto=format&fit=crop&w=800&q=80">
+<h3>Roma</h3>
+<p>Explora el Coliseo, el Vaticano y la deliciosa gastronomía italiana.</p>
+<div class="precio">Desde €799</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80">
+<h3>Londres</h3>
+<p>Conoce el Big Ben, el Palacio de Buckingham y los mejores museos.</p>
+<div class="precio">Desde €950</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="ofertas">
+
+<h2>¿Por qué viajar con nosotros?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>✈️ Vuelos incluidos</h3>
+<p>Los mejores precios con aerolíneas internacionales.</p>
+</div>
+
+<div class="card">
+<h3>🏨 Hoteles 4 y 5 estrellas</h3>
+<p>Hospedaje cómodo y seguro en las principales ciudades.</p>
+</div>
+
+<div class="card">
+<h3>🗺️ Tours guiados</h3>
+<p>Recorre Europa con guías profesionales en español.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+<h2>Solicita tu Cotización</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre completo" required><br>
+
+<input type="email" placeholder="Correo electrónico" required><br>
+
+<textarea rows="5" placeholder="¿A qué país deseas viajar?"></textarea><br>
+
+<button type="submit">Enviar Solicitud</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Europa Travel | Tu próxima aventura comienza aquí.</p>
+
+</footer>
+
+</body>
+</html>

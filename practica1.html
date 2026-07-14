@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinos Turísticos Ecuador</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow:hidden;
+}
+
+/* HEADER */
+
+header{
+    position:absolute;
+    width:100%;
+    top:0;
+    left:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:100;
+}
+
+.logo{
+    color:#F8F9FA;
+    font-size:30px;
+    font-weight:700;
+}
+
+nav a{
+    color:#F8F9FA;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#FFD166;
+}
+
+/* CARRUSEL */
+
+.slider{
+    width:100%;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    transition:1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slide::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.35)
+    );
+}
+
+.content{
+    position:absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+    color:white;
+    max-width:600px;
+    z-index:10;
+}
+
+.content span{
+    color:#FFD166;
+    font-size:22px;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.content h1{
+    font-size:70px;
+    line-height:1.1;
+    margin:15px 0;
+}
+
+.content p{
+    font-size:18px;
+    margin-bottom:25px;
+    color:#F1F1F1;
+}
+
+.content button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#06D6A0;
+    color:white;
+    font-weight:600;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 20px rgba(6,214,160,.4);
+}
+
+.content button:hover{
+    background:#118AB2;
+    transform:translateY(-3px);
+}
+
+/* BOTONES */
+
+.btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(8px);
+    color:#FFD166;
+    font-size:25px;
+    cursor:pointer;
+    z-index:20;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#FFD166;
+    color:#222;
+}
+
+.prev{
+    left:20px;
+}
+
+.next{
+    right:20px;
+}
+
+/* MINIATURAS */
+
+.thumbnails{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:15px;
+    z-index:30;
+}
+
+.thumb{
+    width:120px;
+    height:80px;
+    border-radius:12px;
+    overflow:hidden;
+    cursor:pointer;
+    border:2px solid transparent;
+    transition:.3s;
+}
+
+.thumb img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.thumb:hover{
+    transform:scale(1.05);
+}
+
+.thumb.active{
+    border:3px solid #FFD166;
+    box-shadow:0 0 15px rgba(255,209,102,.8);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header{
+        padding:20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .content h1{
+        font-size:45px;
+    }
+
+    .content{
+        left:20px;
+        right:20px;
+    }
+
+    .thumbnails{
+        bottom:10px;
+        gap:10px;
+    }
+
+    .thumb{
+        width:80px;
+        height:60px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌎 Destinos Turísticos</div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Viajes</a>
+        <a href="#">Contactos</a>
+    </nav>
+</header>
+
+<div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide active"
+         style="background-image:url('https://d3rr2gvhjw0wwy.cloudfront.net/uploads/activity_headers/71193/900x600-1-50-a9884c5752928a4fbc53a9af4785c03b.jpg');">
+
+        <div class="content">
+            <span>Salango</span>
+            <h1>Isla<br>Los Ahorcados</h1>
+            <p>Descubre la belleza del océano, paisajes únicos y gastronomía increíble.</p>
+            <button onclick="window.open('https://es.wikipedia.org/wiki/Salango')">
+                Descubrir destino
+            </button>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide"
+         style="background-image:url('https://img.goraymi.com/2021/01/31/9bc04d51d299d093fedbff0761efbce1_xl.jpg');">
+
+        <div class="content">
+            <span>Puerto López</span>
+            <h1>Malecón<br>Julio Izurieta</h1>
+            <p>Disfruta de atardeceres únicos frente al mar.</p>
+            <button onclick="window.open('https://puerto-lopez.com/es/')">
+                Descubrir destino
+            </button>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide"
+         style="background-image:url('https://www.latamairlines.com/content/dam/latamxp/sites/vamos-latam/news-ecuador-2023/destino/Img1_Ba%C3%B1os.png');">
+
+        <div class="content">
+            <span>Baños de Agua Santa</span>
+            <h1>Cascadas<br>y Aventura</h1>
+            <p>Vive experiencias llenas de naturaleza y adrenalina.</p>
+            <button onclick="window.open('https://bananomeridiano.com/banos-de-agua-santa/')">
+                Descubrir destino
+            </button>
+        </div>
+    </div>
+
+    <!-- BOTONES -->
+    <button class="btn prev">&#10094;</button>
+    <button class="btn next">&#10095;</button>
+
+    <!-- MINIATURAS -->
+    <div class="thumbnails">
+
+        <div class="thumb active">
+            <img src="https://d3rr2gvhjw0wwy.cloudfront.net/uploads/activity_headers/71193/900x600-1-50-a9884c5752928a4fbc53a9af4785c03b.jpg">
+        </div>
+
+        <div class="thumb">
+            <img src="https://img.goraymi.com/2021/01/31/9bc04d51d299d093fedbff0761efbce1_xl.jpg">
+        </div>
+
+        <div class="thumb">
+            <img src="https://www.latamairlines.com/content/dam/latamxp/sites/vamos-latam/news-ecuador-2023/destino/Img1_Ba%C3%B1os.png">
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+const slides = document.querySelectorAll('.slide');
+const thumbs = document.querySelectorAll('.thumb');
+
+const siguiente=document.getElementsByTagName('siguiente');
+const anterior=document.getElementsByTagName('anterior');
+
+let current = 0;
+
+function showSlide(index){
+
+    slides.forEach(slide => slide.classList.remove('active'));
+    thumbs.forEach(thumb => thumb.classList.remove('active'));
+
+    slides[index].classList.add('active');
+    thumbs[index].classList.add('active');
+
+    current = index;
+}
+
+document.querySelector('.next').onclick = () => {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+};
+
+document.querySelector('.prev').onclick = () => {
+    current = (current - 1 + slides.length) % slides.length;
+    showSlide(current);
+};
+
+thumbs.forEach((thumb,index)=>{
+    thumb.onclick = () => showSlide(index);
+});
+
+/* AUTO PLAY */
+setInterval(()=>{
+    current = (current + 1) % slides.length;
+    showSlide(current);
+},10000);
+
+</script>
+
+</body>
+</html>
+
+
+
+
